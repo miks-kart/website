@@ -38,7 +38,7 @@ export default function Index({ data, postOne, postTwo, contactForm, hero }) {
     {/* Убираем img с логотипом отсюда */}
   </div>
 
-  {/* Новые блоки с логотипами и текстом */}
+  {/* Новые блоки с логотипами и текстом  */}
   <div className="space-y-6 md:space-y-4">
     {data.featureBlocks?.map((block, index) => (
   <div 
