@@ -63,10 +63,6 @@ headingSix: резина
 tiresId: resina
 tires:
   - item:
-      heading: Резина **Мега (Россия)**
-      headingSimple: Резина Мега (Россия)
-      price: 10000
-  - item:
       heading: Резина **Duro (Китай)**
       headingSimple: Резина Duro (Китай)
       price: 14000
