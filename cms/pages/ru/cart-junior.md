@@ -110,10 +110,6 @@ engines:
 tiresHeading: резина
 tires:
   - item:
-      heading: Резина **Мега (Россия)**
-      headingSimple: Мега (Россия) комплект 4 колеса
-      price: 11000
-  - item:
       heading: Резина **Duro (Китай)**
       headingSimple: DURO (Китай) комплект 4 колеса
       price: 14000
