@@ -213,6 +213,14 @@ export default function Header({ data, bg, currentPage, headerAnchors }) {
       </nav>
 <div className="fixed-btn">
   <div className="flex flex-col gap-3">
+    <Link target="_blank" href="https://max.ru/u/f9LHodD0cOLzUQwRFOn5QdmaYHqik-cIO6fuz9uESuiJnDn5qhsNe3ukhZw">
+      <img 
+        src="/images/max.svg" 
+        width={32} 
+        height={32}
+        alt="max"
+      />
+    </Link>
     <Link target="_blank" href="https://api.whatsapp.com/send/?phone=79206346466&text=%D0%94%D0%BE%D0%B1%D1%80%D1%8B%D0%B9+%D0%B4%D0%B5%D0%BD%D1%8C%21+%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C+%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0%2C+&type=phone_number&app_absent=0">
       <img 
         src="/images/wa.svg" 
